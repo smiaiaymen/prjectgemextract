@@ -1,0 +1,39 @@
+/* ==== Tailwind core (must be first) ==== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==== Optional global polish ==== */
+@layer base {
+  html {
+    /* pleasant system font stack */
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter,
+    "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Better focus outline for accessibility */
+  :focus-visible {
+    @apply outline-none ring-2 ring-indigo-400/70;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+/* ==== Utilities you may reuse ==== */
+
+/* Login/Register blob animation helper */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50%      { transform: translateY(-16px) rotate(6deg); }
+}
+.blob { animation: floaty 12s ease-in-out infinite; }
+
+/* Narrow, subtle scrollbar (Chromium) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, .35); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, .5); }
