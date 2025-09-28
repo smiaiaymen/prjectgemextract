@@ -1,0 +1,31 @@
+# Global
+.DS_Store
+Thumbs.db
+*.log
+*.env
+.env*
+coverage/
+dist/
+build/
+tmp/
+.temp/
+*.iml
+.idea/
+.vscode/
+
+# Node/Angular (adjust path if your UI folder name differs)
+gemextract-ui/node_modules/
+gemextract-ui/.angular/
+gemextract-ui/package-lock.json
+
+# Java/Maven
+**/target/
+**/.mvn/
+**/mvnw
+**/mvnw.cmd
+**/.project
+**/.settings/
+**/.classpath
+
+# OS / tools
+*.swp

@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS profiles (
+                                        id BIGSERIAL PRIMARY KEY,
+                                        user_id BIGINT UNIQUE NOT NULL,
+                                        first_name VARCHAR(255),
+    last_name  VARCHAR(255),
+    headline   VARCHAR(255),
+    bio        TEXT,
+    location   VARCHAR(255),
+    work_mode  VARCHAR(20),
+    experience_years INT,
+    skills_csv  VARCHAR(2000),
+    domains_csv VARCHAR(1000),
+    linkedin VARCHAR(255),
+    github   VARCHAR(255),
+    portfolio VARCHAR(255),
+    completed BOOLEAN DEFAULT FALSE,
+    skipped   BOOLEAN DEFAULT FALSE,
+    completed_at TIMESTAMP NULL,
+    skipped_at   TIMESTAMP NULL,
+    created_at TIMESTAMP DEFAULT NOW(),
+    updated_at TIMESTAMP DEFAULT NOW()
+    );
